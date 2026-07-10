@@ -1,6 +1,6 @@
 # Deep Research Agent
 
-https://github.com/husskhosravi/agentic_deep-research/blob/main/assets/gradio-ui.png
+![Gradio User Interface Dashboard](assets/gradio-ui.png)
 
 A multi-agent deep research pipeline built with the OpenAI Agents SDK. Give it a question and a team of specialised agents will plan a set of web searches, run them in parallel, synthesise the findings into a detailed report, and email that report to you. The whole thing runs behind a simple Gradio web interface.
 
