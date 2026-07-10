@@ -82,6 +82,8 @@ agentic_deep-research/
 ├── messenger.py           # Email (SMTP) and Pushover helpers
 ├── assets/
 │   └── research-trace.png # Example trace (see Tracing)
+│   ├── gradio-ui.png      # Visual capture showing the web application dashboard
+│   └── example-report.pdf # Sample copy of a finished deep research compilation
 ├── pyproject.toml
 ├── requirements.txt
 └── .env.example
