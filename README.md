@@ -9,6 +9,7 @@ Built while working through Ed Donner's Agentic AI Engineering course, then rebu
 ## Overview
 
 The core idea is to orchestrate the workflow in plain Python rather than handing control to a single large language model. Each step is a separate call to `Runner.run()`, and each agent has one clearly defined job. This keeps the system predictable, easy to debug, and easy to extend.
+An example of a compiled markdown report exported to PDF can be viewed here: [Download Example Research Report PDF](assets/example-report.pdf).
 
 ## Architecture
 
